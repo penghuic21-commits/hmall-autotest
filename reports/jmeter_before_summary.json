@@ -1,0 +1,21 @@
+{
+  "total": 100,
+  "success": 82,
+  "errors": 18,
+  "error_rate_pct": 18.0,
+  "duration_sec": 4.36,
+  "tps": 22.91,
+  "avg_ms": 687.49,
+  "p90_ms": 758.0,
+  "p95_ms": 769.0,
+  "p99_ms": 782.0,
+  "max_ms": 785.0,
+  "status_code_distribution": {
+    "200": 82,
+    "500": 18
+  },
+  "tag": "before",
+  "deadlock_log_hits": 90,
+  "threads_total": 20,
+  "loops": 5
+}

@@ -1,0 +1,20 @@
+{
+  "total": 100,
+  "success": 100,
+  "errors": 0,
+  "error_rate_pct": 0.0,
+  "duration_sec": 2.11,
+  "tps": 47.44,
+  "avg_ms": 281.36,
+  "p90_ms": 409.0,
+  "p95_ms": 422.0,
+  "p99_ms": 436.0,
+  "max_ms": 448.0,
+  "status_code_distribution": {
+    "200": 100
+  },
+  "tag": "after",
+  "deadlock_log_hits": 0,
+  "threads_total": 20,
+  "loops": 5
+}
